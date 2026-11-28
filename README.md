@@ -40,7 +40,7 @@ Según el historial de Git y la bitácora del proyecto:
 | Dorian Vásquez Solís | `Dorian` | `connection.py` y avance inicial del Módulo 1 |
 | Dave Navarro Madrigal | `DaveNavarro20` | Módulo 2 (rendimiento) |
 | Ezequiel Ulloa | `Ezequiel Ulloa` | Módulo 5 (auditoría) y script de creación de usuarios |
-| (completar nombre) | `keneth023` | Módulo 6 (mantenimiento preventivo) |
+| Keneth Jara Herrera | `keneth023` | Módulo 6 (mantenimiento preventivo) |
 
 ## Arquitectura
 
