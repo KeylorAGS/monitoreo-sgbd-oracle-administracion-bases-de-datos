@@ -1,0 +1,22 @@
+# Variables de entorno / credenciales
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+env/
+.venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Sistema operativo / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs y datos temporales
+*.log
+*.tmp
